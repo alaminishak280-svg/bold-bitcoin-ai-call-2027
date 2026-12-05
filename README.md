@@ -17,4 +17,6 @@ Entry for [One Line, 2027: The Bold Bitcoin and AI Call](https://make.fun/bounty
 - **The mechanism is AI.** Autonomous AI agents with their own wallets are the new marginal buyers: they sweep every dip programmatically, so the 2027 rally is driven by machine demand, not retail hype.
 - **The call is falsifiable.** If $41,700 breaks, the thesis is wrong — a reader in 2027 can check the line and call it wrong.
 
+The 3.618 extension is not a guess at a round number: measured from the verified $41,700 flush low, it projects the exact structure the market printed, and $150,871 is simply where that extension lands. What changes the 2027 structure is who buys the dips now — AI agents with their own wallets sweep every pullback the moment it appears, so selloffs get absorbed mechanically instead of cascading into panic. If $41,700 breaks, the low that anchors the whole extension is gone and the call is wrong, full stop.
+
 `main.py` (Python standard library only, no network calls) writes the line to `/output/entry.txt`.
